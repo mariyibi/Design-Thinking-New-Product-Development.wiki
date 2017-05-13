@@ -1,0 +1,8 @@
+This project is geared towards developing a human-centered, prototype-driven process for innovation that can be applied to products, services, and organizational design particularly tailored for the Health Sector. As it becomes increasingly  necessary to innovate in every aspect of health care service delivery. We aim to develop our capabilities hinging on the key concepts and tenets of design thinking to find long lasting solutions to key healthcare industry challenges. 
+
+Design thinking ensures that Organizations are constantly  taking boldly calculated, strategically— informed risks. The process also ensures consumers are put at the heart of decision making and that at the center of every decision there is no compromise to the consumer healthcare experience.
+
+ "In healthcare, change is happening everywhere, every day—and there's no indication the revolution will slow down anytime soon.But how can we make sense of all the converging points, and the tides of change on both sides of the healthcare transaction? It's called design—defined as identifying and solving problems through human understanding, anthropology, and a comprehensive, experience-based approach to human behavior. 
+Design has tremendous power. We want to help you make sense of it, so that you can use it in your work as a healthcare marketing and strategy professional." - Healthcare Design Thinking Institute.
+
+As Deepa Prahalad and Ravi Sawhney’s Map the Future of Design for Enhanced Customer Experience suggested, “The key to developing truly breakthrough products and services can be found in first understanding the consumer experience and then innovating meaningful ways of transforming it.”
